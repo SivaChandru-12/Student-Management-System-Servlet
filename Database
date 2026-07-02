@@ -1,0 +1,37 @@
+-- ===========================================
+-- Student Management System Database Script
+-- Oracle Database 21c
+-- ===========================================
+
+-- Create Table
+
+CREATE TABLE STUDENT
+(
+    STUDENT_ID NUMBER PRIMARY KEY,
+    STUDENT_NAME VARCHAR2(50),
+    DEPARTMENT VARCHAR2(30),
+    MARKS NUMBER(3)
+);
+
+-- Sample Data
+
+INSERT INTO STUDENT VALUES
+(101,'Siva','CSE',95);
+
+INSERT INTO STUDENT VALUES
+(102,'Arun','IT',88);
+
+INSERT INTO STUDENT VALUES
+(103,'Karthik','ECE',91);
+
+INSERT INTO STUDENT VALUES
+(104,'Vijay','EEE',85);
+
+INSERT INTO STUDENT VALUES
+(105,'Rahul','MECH',79);
+
+COMMIT;
+
+-- View Records
+
+SELECT * FROM STUDENT;
